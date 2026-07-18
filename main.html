@@ -1,21 +1,96 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Restaurant Menu</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Menu</title>
+   
+    <style>
+   
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa; 
+  color: #333;
+  margin: 0;
+  padding: 40px 20px;
+}
+
+
+.menu-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  justify-content: center;
+}
+
+
+.menu-category {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08); 
+  padding: 25px;
+  flex: 1;
+  min-width: 300px; 
+  transition: transform 0.3s ease;
+}
+
+.menu-category:hover {
+  transform: translateY(-5px);
+}
+
+.menu-category h2 {
+  text-align: center;
+  color: #e67e22;
+  border-bottom: 2px dashed #eee;
+  padding-bottom: 15px;
+  margin-top: 0;
+}
+
+.menu-category p {
+  padding: 12px 15px;
+  margin: 10px 0;
+  background-color: #fff9f2;
+  border-left: 4px solid #e67e22;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+  cursor: default;
+}
+
+.menu-category p:hover {
+  background-color: #ffe8cc;
+}
+    </style>
 </head>
 <body>
- <h1>Restaurant Menu Iteration</h1>
-    <h2>Breakfast Menu</h2>
-    <div id="breakfastTotalItems"></div>
-    <div id="breakfastMenuItems"></div>
 
-    <h2>Main Course Menu</h2>
-    <div id="maincourseTotalItems"></div>
-    <div id="maincourseMenuItems"></div>
+    <h1 style="text-align: center; color: #333; margin-bottom: 30px;">🍽️ Restaurant Menu Iteration</h1>
 
-    <h2>Dessert Menu</h2>
-    <div id="dessertTotalItems"></div>
-    <div id="dessertMenuItems"></div>
+    <div class="menu-container">
+
+        <div class="menu-category">
+            <h2>Breakfast Menu</h2>
+            <div id="breakfastTotalItems" class="total-items"></div>
+            <div id="breakfastMenuItems"></div>
+        </div>
+
+        <div class="menu-category">
+            <h2>Main Course Menu</h2>
+            <div id="maincourseTotalItems" class="total-items"></div>
+            <div id="maincourseMenuItems"></div>
+        </div>
+
+        <div class="menu-category">
+            <h2>Dessert Menu</h2>
+            <div id="dessertTotalItems" class="total-items"></div>
+            <div id="dessertMenuItems"></div>
+        </div>
+
+    </div>
+
     <script src="./restaurant_menu.js"></script>
 </body>
 </html>
